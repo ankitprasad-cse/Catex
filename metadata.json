@@ -1,0 +1,8 @@
+{
+  "name": "Campus Courtyard Canteen",
+  "description": "A realistic dual-portal Indian college canteen ordering and kitchen management web app with live cross-tab sync and scannable QR digital E-Receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
